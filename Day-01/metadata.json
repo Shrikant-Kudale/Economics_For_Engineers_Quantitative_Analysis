@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-08-01",
+  "topic": "Scarcity, Opportunity Cost, Marginal Analysis & Production Possibility Frontier",
+  "commit_messages": [
+    "Day 01: outline opportunity cost and the PPF principles in README",
+    "Day 01: document key formulas for opportunity cost and the PPF",
+    "Day 01: implement econ_model.py for opportunity cost and the PPF",
+    "Day 01: add worked numerical example and interpretation",
+    "Day 01: add practice exercises and finalise metadata"
+  ]
+}
