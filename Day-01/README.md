@@ -107,3 +107,5 @@ print(np.round(y, 2))
 > Revision note 1 (Day 01): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 01): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 01): Added a reminder to cross-check answers by hand calculation.
