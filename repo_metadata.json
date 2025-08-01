@@ -1,0 +1,195 @@
+{
+  "repository": "Economics-for-Engineers-Quantitative-Analysis",
+  "start_date": "2025-08-01",
+  "end_date": "2025-08-31",
+  "timezone": "+05:30",
+  "total_days": 31,
+  "days": [
+    {
+      "day": 1,
+      "date": "2025-08-01",
+      "folder": "Day-01",
+      "topic": "Scarcity, Opportunity Cost, Marginal Analysis & Production Possibility Frontier"
+    },
+    {
+      "day": 2,
+      "date": "2025-08-02",
+      "folder": "Day-02",
+      "topic": "Law of Demand, Law of Supply & Market Equilibrium Price Solver"
+    },
+    {
+      "day": 3,
+      "date": "2025-08-03",
+      "folder": "Day-03",
+      "topic": "Price, Income & Cross Elasticity of Demand ($E_d = \\frac{\\%\\Delta Q}{\\%\\Delta P}$)"
+    },
+    {
+      "day": 4,
+      "date": "2025-08-04",
+      "folder": "Day-04",
+      "topic": "Consumer Surplus, Producer Surplus & Deadweight Loss of Taxation"
+    },
+    {
+      "day": 5,
+      "date": "2025-08-05",
+      "folder": "Day-05",
+      "topic": "Theory of Consumer Choice — Utility Maximization & Indifference Curves"
+    },
+    {
+      "day": 6,
+      "date": "2025-08-06",
+      "folder": "Day-06",
+      "topic": "Production Functions — Short-Run Law of Diminishing Returns & Cobb-Douglas"
+    },
+    {
+      "day": 7,
+      "date": "2025-08-07",
+      "folder": "Day-07",
+      "topic": "Cost Concepts — Fixed, Variable, Sunk, Marginal & Average Cost Curves"
+    },
+    {
+      "day": 8,
+      "date": "2025-08-08",
+      "folder": "Day-08",
+      "topic": "Break-Even Analysis & Cost-Volume-Profit (CVP) Margin of Safety"
+    },
+    {
+      "day": 9,
+      "date": "2025-08-09",
+      "folder": "Day-09",
+      "topic": "Perfect Competition — Short-Run Shutdown Point & Long-Run Equilibrium"
+    },
+    {
+      "day": 10,
+      "date": "2025-08-10",
+      "folder": "Day-10",
+      "topic": "Monopoly, Price Discrimination (1st, 2nd, 3rd Degree) & Lerner Index"
+    },
+    {
+      "day": 11,
+      "date": "2025-08-11",
+      "folder": "Day-11",
+      "topic": "Monopolistic Competition & Oligopoly (Cournot Duopoly & Kinked Demand)"
+    },
+    {
+      "day": 12,
+      "date": "2025-08-12",
+      "folder": "Day-12",
+      "topic": "Game Theory for Engineers — Payoff Matrices, Dominant Strategies & Nash Equilibrium"
+    },
+    {
+      "day": 13,
+      "date": "2025-08-13",
+      "folder": "Day-13",
+      "topic": "Time Value of Money — Simple vs. Compound Interest & Nominal vs. Effective Rates"
+    },
+    {
+      "day": 14,
+      "date": "2025-08-14",
+      "folder": "Day-14",
+      "topic": "Cash Flow Diagrams & Equivalence Factors ($F/P, P/F, F/A, P/A, A/P, A/F$)"
+    },
+    {
+      "day": 15,
+      "date": "2025-08-15",
+      "folder": "Day-15",
+      "topic": "Arithmetic & Geometric Gradient Cash Flow Series"
+    },
+    {
+      "day": 16,
+      "date": "2025-08-16",
+      "folder": "Day-16",
+      "topic": "Net Present Value (NPV) & Future Worth Comparison of Engineering Alternatives"
+    },
+    {
+      "day": 17,
+      "date": "2025-08-17",
+      "folder": "Day-17",
+      "topic": "Internal Rate of Return (IRR) & Incremental IRR Analysis (`scipy.optimize.brentq`)"
+    },
+    {
+      "day": 18,
+      "date": "2025-08-18",
+      "folder": "Day-18",
+      "topic": "Payback Period, Discounted Payback & Profitability Index (PI)"
+    },
+    {
+      "day": 19,
+      "date": "2025-08-19",
+      "folder": "Day-19",
+      "topic": "Benefit-Cost Ratio (BCR) Analysis for Public Infrastructure Projects"
+    },
+    {
+      "day": 20,
+      "date": "2025-08-20",
+      "folder": "Day-20",
+      "topic": "Depreciation Accounting — Straight-Line, Declining Balance & Sum-of-Years-Digits"
+    },
+    {
+      "day": 21,
+      "date": "2025-08-21",
+      "folder": "Day-21",
+      "topic": "Equipment Replacement Analysis — Defender vs. Challenger Economic Service Life"
+    },
+    {
+      "day": 22,
+      "date": "2025-08-22",
+      "folder": "Day-22",
+      "topic": "Make-vs-Buy Decisions & Cloud CapEx vs. OpEx Engineering Trade-Offs"
+    },
+    {
+      "day": 23,
+      "date": "2025-08-23",
+      "folder": "Day-23",
+      "topic": "Inflation-Adjusted Cash Flows — Real vs. Nominal Interest Rates (Fisher Equation)"
+    },
+    {
+      "day": 24,
+      "date": "2025-08-24",
+      "folder": "Day-24",
+      "topic": "Sensitivity Analysis, Scenario Modeling & Decision Trees Under Risk"
+    },
+    {
+      "day": 25,
+      "date": "2025-08-25",
+      "folder": "Day-25",
+      "topic": "Macroeconomics — GDP Measurement (Expenditure, Income & Value-Added Approaches)"
+    },
+    {
+      "day": 26,
+      "date": "2025-08-26",
+      "folder": "Day-26",
+      "topic": "Inflation Indices (CPI, WPI, GDP Deflator) & Unemployment Types"
+    },
+    {
+      "day": 27,
+      "date": "2025-08-27",
+      "folder": "Day-27",
+      "topic": "Monetary Policy — Central Bank Repo Rates, Money Multiplier & Open Market Ops"
+    },
+    {
+      "day": 28,
+      "date": "2025-08-28",
+      "folder": "Day-28",
+      "topic": "Fiscal Policy — Government Budgeting, Multiplier Effect & Crowding Out"
+    },
+    {
+      "day": 29,
+      "date": "2025-08-29",
+      "folder": "Day-29",
+      "topic": "International Trade — Comparative Advantage, Exchange Rates & Balance of Payments"
+    },
+    {
+      "day": 30,
+      "date": "2025-08-30",
+      "folder": "Day-30",
+      "topic": "Behavioral Economics — Loss Aversion, Sunk Cost Fallacy & Anchoring"
+    },
+    {
+      "day": 31,
+      "date": "2025-08-31",
+      "folder": "Day-31",
+      "topic": "Capstone — Automated Engineering Project Appraisal & NPV/IRR/BCR Toolkit"
+    }
+  ]
+}
