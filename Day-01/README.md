@@ -117,3 +117,5 @@ print(np.round(y, 2))
 > Revision note 6 (Day 01): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 01): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 01): Polished the key takeaways section.
