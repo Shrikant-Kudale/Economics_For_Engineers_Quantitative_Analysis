@@ -122,3 +122,5 @@ print(brentq(excess_demand, 0, 200))       # equilibrium price
 > Revision note 3 (Day 02): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 02): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 02): Noted an extension idea for further practice.
