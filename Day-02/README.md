@@ -128,3 +128,5 @@ print(brentq(excess_demand, 0, 200))       # equilibrium price
 > Revision note 6 (Day 02): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 02): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 02): Polished the key takeaways section.
