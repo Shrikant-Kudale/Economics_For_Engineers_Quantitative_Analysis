@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-08-02",
+  "topic": "Law of Demand, Law of Supply & Market Equilibrium Price Solver",
+  "commit_messages": [
+    "Day 02: outline market equilibrium principles in README",
+    "Day 02: document key formulas for market equilibrium",
+    "Day 02: implement econ_model.py for market equilibrium",
+    "Day 02: add worked numerical example and interpretation",
+    "Day 02: add practice exercises and finalise metadata"
+  ]
+}
