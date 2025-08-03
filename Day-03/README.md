@@ -107,3 +107,5 @@ print(statistics.mean(samples), statistics.stdev(samples))
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 03): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 03): Clarified the interpretation of the numerical results.
