@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-08-03",
+  "topic": "Price, Income & Cross Elasticity of Demand ($E_d = \\frac{\\%\\Delta Q}{\\%\\Delta P}$)",
+  "commit_messages": [
+    "Day 03: outline elasticity of demand principles in README",
+    "Day 03: document key formulas for elasticity of demand",
+    "Day 03: implement econ_model.py for elasticity of demand",
+    "Day 03: add worked numerical example and interpretation",
+    "Day 03: add practice exercises and finalise metadata"
+  ]
+}
