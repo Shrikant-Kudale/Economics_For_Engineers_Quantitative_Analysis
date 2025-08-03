@@ -109,3 +109,5 @@ print(statistics.mean(samples), statistics.stdev(samples))
 > Revision note 1 (Day 03): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 03): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 03): Added a reminder to cross-check answers by hand calculation.
