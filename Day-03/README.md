@@ -117,3 +117,5 @@ print(statistics.mean(samples), statistics.stdev(samples))
 > Revision note 5 (Day 03): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 03): Re-read the code comments for clarity.
+
+> Revision note 1 (Day 03): Reviewed the formulas and units for consistency.
