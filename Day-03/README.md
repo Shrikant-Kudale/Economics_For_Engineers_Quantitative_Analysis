@@ -133,3 +133,5 @@ print(statistics.mean(samples), statistics.stdev(samples))
 > Revision note 7 (Day 03): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 03): Polished the key takeaways section.
+
+> Revision note 9 (Day 03): Reviewed the formulas and units for consistency.
