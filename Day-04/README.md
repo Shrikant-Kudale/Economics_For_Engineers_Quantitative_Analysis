@@ -128,3 +128,5 @@ print(demand_price)             # willingness to pay at each quantity
 > Revision note 6 (Day 04): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 04): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 04): Polished the key takeaways section.
