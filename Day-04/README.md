@@ -116,3 +116,5 @@ print(demand_price)             # willingness to pay at each quantity
 > Revision note 5 (Day 04): Noted an extension idea for further practice.
 
 > Revision note 1 (Day 04): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 04): Clarified the interpretation of the numerical results.
