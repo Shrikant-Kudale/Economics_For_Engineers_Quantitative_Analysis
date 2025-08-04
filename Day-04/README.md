@@ -122,3 +122,5 @@ print(demand_price)             # willingness to pay at each quantity
 > Revision note 3 (Day 04): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 04): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 04): Noted an extension idea for further practice.
