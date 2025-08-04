@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-08-04",
+  "topic": "Consumer Surplus, Producer Surplus & Deadweight Loss of Taxation",
+  "commit_messages": [
+    "Day 04: outline surplus and deadweight loss principles in README",
+    "Day 04: document key formulas for surplus and deadweight loss",
+    "Day 04: implement econ_model.py for surplus and deadweight loss",
+    "Day 04: add worked numerical example and interpretation",
+    "Day 04: add practice exercises and finalise metadata"
+  ]
+}
