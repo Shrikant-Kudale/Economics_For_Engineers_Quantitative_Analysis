@@ -115,3 +115,5 @@ print(res.x)
 > Revision note 4 (Day 05): Tidied wording in the worked example description.
 
 > Revision note 1 (Day 05): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 05): Clarified the interpretation of the numerical results.
