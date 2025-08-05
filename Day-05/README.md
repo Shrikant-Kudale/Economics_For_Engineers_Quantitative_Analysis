@@ -117,3 +117,5 @@ print(res.x)
 > Revision note 1 (Day 05): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 05): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 05): Added a reminder to cross-check answers by hand calculation.
