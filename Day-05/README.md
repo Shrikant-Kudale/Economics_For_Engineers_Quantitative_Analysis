@@ -123,3 +123,5 @@ print(res.x)
 > Revision note 4 (Day 05): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 05): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 05): Re-read the code comments for clarity.
