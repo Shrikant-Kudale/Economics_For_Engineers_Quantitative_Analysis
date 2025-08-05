@@ -119,3 +119,5 @@ print(res.x)
 > Revision note 2 (Day 05): Clarified the interpretation of the numerical results.
 
 > Revision note 3 (Day 05): Added a reminder to cross-check answers by hand calculation.
+
+> Revision note 4 (Day 05): Tidied wording in the worked example description.
