@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-08-05",
+  "topic": "Theory of Consumer Choice — Utility Maximization & Indifference Curves",
+  "commit_messages": [
+    "Day 05: outline utility maximisation principles in README",
+    "Day 05: document key formulas for utility maximisation",
+    "Day 05: implement econ_model.py for utility maximisation",
+    "Day 05: add worked numerical example and interpretation",
+    "Day 05: add practice exercises and finalise metadata"
+  ]
+}
