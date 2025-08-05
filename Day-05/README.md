@@ -125,3 +125,5 @@ print(res.x)
 > Revision note 5 (Day 05): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 05): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 05): Confirmed the exercises match the day's learning goals.
