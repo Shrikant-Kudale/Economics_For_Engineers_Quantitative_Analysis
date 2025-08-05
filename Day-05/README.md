@@ -107,3 +107,5 @@ print(res.x)
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 05): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 05): Clarified the interpretation of the numerical results.
