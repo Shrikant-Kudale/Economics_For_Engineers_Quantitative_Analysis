@@ -129,3 +129,5 @@ print(res.x)               # labour level where MP is largest
 > Revision note 6 (Day 06): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 06): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 06): Polished the key takeaways section.
