@@ -123,3 +123,5 @@ print(res.x)               # labour level where MP is largest
 > Revision note 3 (Day 06): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 06): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 06): Noted an extension idea for further practice.
