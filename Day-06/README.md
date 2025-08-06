@@ -107,3 +107,5 @@ print(res.x)               # labour level where MP is largest
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 06): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 06): Clarified the interpretation of the numerical results.
