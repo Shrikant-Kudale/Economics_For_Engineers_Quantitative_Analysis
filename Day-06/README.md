@@ -115,3 +115,5 @@ print(res.x)               # labour level where MP is largest
 > Revision note 4 (Day 06): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 06): Noted an extension idea for further practice.
+
+> Revision note 1 (Day 06): Reviewed the formulas and units for consistency.
