@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-08-06",
+  "topic": "Production Functions — Short-Run Law of Diminishing Returns & Cobb-Douglas",
+  "commit_messages": [
+    "Day 06: outline production functions principles in README",
+    "Day 06: document key formulas for production functions",
+    "Day 06: implement econ_model.py for production functions",
+    "Day 06: add worked numerical example and interpretation",
+    "Day 06: add practice exercises and finalise metadata"
+  ]
+}
