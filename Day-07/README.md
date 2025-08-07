@@ -109,3 +109,5 @@ print(math.sqrt(fc / k))      # output that minimises ATC
 > Revision note 1 (Day 07): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 07): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 07): Added a reminder to cross-check answers by hand calculation.
