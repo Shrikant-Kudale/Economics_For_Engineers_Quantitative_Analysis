@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-08-07",
+  "topic": "Cost Concepts — Fixed, Variable, Sunk, Marginal & Average Cost Curves",
+  "commit_messages": [
+    "Day 07: outline cost concepts principles in README",
+    "Day 07: document key formulas for cost concepts",
+    "Day 07: implement econ_model.py for cost concepts",
+    "Day 07: add worked numerical example and interpretation",
+    "Day 07: add practice exercises and finalise metadata"
+  ]
+}
