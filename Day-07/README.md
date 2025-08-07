@@ -125,3 +125,5 @@ print(math.sqrt(fc / k))      # output that minimises ATC
 > Revision note 4 (Day 07): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 07): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 07): Re-read the code comments for clarity.
