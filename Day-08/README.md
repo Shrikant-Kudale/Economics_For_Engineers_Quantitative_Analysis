@@ -112,3 +112,5 @@ print(brentq(profit, 1, 100000))        # break-even volume
 > Revision note 3 (Day 08): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 08): Tidied wording in the worked example description.
+
+> Revision note 1 (Day 08): Reviewed the formulas and units for consistency.
