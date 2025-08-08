@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-08-08",
+  "topic": "Break-Even Analysis & Cost-Volume-Profit (CVP) Margin of Safety",
+  "commit_messages": [
+    "Day 08: outline break-even and CVP principles in README",
+    "Day 08: document key formulas for break-even and CVP",
+    "Day 08: implement econ_model.py for break-even and CVP",
+    "Day 08: add worked numerical example and interpretation",
+    "Day 08: add practice exercises and finalise metadata"
+  ]
+}
