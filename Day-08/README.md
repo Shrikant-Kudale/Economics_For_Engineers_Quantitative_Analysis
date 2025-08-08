@@ -106,3 +106,5 @@ print(brentq(profit, 1, 100000))        # break-even volume
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 08): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 08): Clarified the interpretation of the numerical results.
