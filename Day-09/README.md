@@ -117,3 +117,5 @@ print(q_ls)
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 09): Reviewed the formulas and units for consistency.
