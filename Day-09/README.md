@@ -131,3 +131,5 @@ print(q_ls)
 > Revision note 6 (Day 09): Re-read the code comments for clarity.
 
 > Revision note 1 (Day 09): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 09): Clarified the interpretation of the numerical results.
