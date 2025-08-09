@@ -127,3 +127,5 @@ print(q_ls)
 > Revision note 4 (Day 09): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 09): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 09): Re-read the code comments for clarity.
