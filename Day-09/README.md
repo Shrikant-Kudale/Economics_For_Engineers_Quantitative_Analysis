@@ -137,3 +137,5 @@ print(q_ls)
 > Revision note 3 (Day 09): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 09): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 09): Noted an extension idea for further practice.
