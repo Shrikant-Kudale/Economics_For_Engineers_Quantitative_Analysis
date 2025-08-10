@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-08-10",
+  "topic": "Monopoly, Price Discrimination (1st, 2nd, 3rd Degree) & Lerner Index",
+  "commit_messages": [
+    "Day 10: outline monopoly and price discrimination principles in README",
+    "Day 10: document key formulas for monopoly and price discrimination",
+    "Day 10: implement econ_model.py for monopoly and price discrimination",
+    "Day 10: add worked numerical example and interpretation",
+    "Day 10: add practice exercises and finalise metadata"
+  ]
+}
