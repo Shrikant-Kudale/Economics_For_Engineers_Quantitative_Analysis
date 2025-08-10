@@ -130,3 +130,5 @@ print(q[np.argmax(profit)])          # grid search for the profit maximum
 > Revision note 5 (Day 10): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 10): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 10): Confirmed the exercises match the day's learning goals.
