@@ -128,3 +128,5 @@ print(q[np.argmax(profit)])          # grid search for the profit maximum
 > Revision note 4 (Day 10): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 10): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 10): Re-read the code comments for clarity.
