@@ -112,3 +112,5 @@ print(fsolve(lambda q: [q[0] - br(q[1]), q[1] - br(q[0])], [10, 10]))
 > Revision note 1 (Day 11): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 11): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 11): Added a reminder to cross-check answers by hand calculation.
