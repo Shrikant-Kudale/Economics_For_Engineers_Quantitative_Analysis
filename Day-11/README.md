@@ -130,3 +130,5 @@ print(fsolve(lambda q: [q[0] - br(q[1]), q[1] - br(q[0])], [10, 10]))
 > Revision note 4 (Day 11): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 11): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 11): Re-read the code comments for clarity.
