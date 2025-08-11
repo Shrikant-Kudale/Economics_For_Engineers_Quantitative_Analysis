@@ -134,3 +134,5 @@ print(fsolve(lambda q: [q[0] - br(q[1]), q[1] - br(q[0])], [10, 10]))
 > Revision note 6 (Day 11): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 11): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 11): Polished the key takeaways section.
