@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-08-11",
+  "topic": "Monopolistic Competition & Oligopoly (Cournot Duopoly & Kinked Demand)",
+  "commit_messages": [
+    "Day 11: outline oligopoly and monopolistic competition principles in README",
+    "Day 11: document key formulas for oligopoly and monopolistic competition",
+    "Day 11: implement econ_model.py for oligopoly and monopolistic competition",
+    "Day 11: add worked numerical example and interpretation",
+    "Day 11: add practice exercises and finalise metadata"
+  ]
+}
