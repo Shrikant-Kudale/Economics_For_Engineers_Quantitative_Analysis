@@ -108,3 +108,5 @@ print(fsolve(lambda q: [q[0] - br(q[1]), q[1] - br(q[0])], [10, 10]))
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 11): Reviewed the formulas and units for consistency.
