@@ -123,3 +123,5 @@ print(pa.max(axis=0))        # best payoff to A against each column
 > Revision note 4 (Day 12): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 12): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 12): Re-read the code comments for clarity.
