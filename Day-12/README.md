@@ -115,3 +115,5 @@ print(pa.max(axis=0))        # best payoff to A against each column
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 12): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 12): Clarified the interpretation of the numerical results.
