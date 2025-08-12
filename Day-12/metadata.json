@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-08-12",
+  "topic": "Game Theory for Engineers — Payoff Matrices, Dominant Strategies & Nash Equilibrium",
+  "commit_messages": [
+    "Day 12: outline game theory and Nash equilibrium principles in README",
+    "Day 12: document key formulas for game theory and Nash equilibrium",
+    "Day 12: implement econ_model.py for game theory and Nash equilibrium",
+    "Day 12: add worked numerical example and interpretation",
+    "Day 12: add practice exercises and finalise metadata"
+  ]
+}
