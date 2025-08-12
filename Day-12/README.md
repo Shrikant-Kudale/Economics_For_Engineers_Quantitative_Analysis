@@ -139,3 +139,5 @@ print(pa.max(axis=0))        # best payoff to A against each column
 > Revision note 6 (Day 12): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 12): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 12): Polished the key takeaways section.
