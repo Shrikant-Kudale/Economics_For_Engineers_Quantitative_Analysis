@@ -118,3 +118,5 @@ print(math.log(2) / math.log(1.08))   # exact doubling time at 8%
 > Revision note 3 (Day 13): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 13): Tidied wording in the worked example description.
+
+> Revision note 1 (Day 13): Reviewed the formulas and units for consistency.
