@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-08-13",
+  "topic": "Time Value of Money — Simple vs. Compound Interest & Nominal vs. Effective Rates",
+  "commit_messages": [
+    "Day 13: outline time value of money principles in README",
+    "Day 13: document key formulas for time value of money",
+    "Day 13: implement econ_model.py for time value of money",
+    "Day 13: add worked numerical example and interpretation",
+    "Day 13: add practice exercises and finalise metadata"
+  ]
+}
