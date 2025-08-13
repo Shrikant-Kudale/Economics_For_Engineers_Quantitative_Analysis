@@ -128,3 +128,5 @@ print(math.log(2) / math.log(1.08))   # exact doubling time at 8%
 > Revision note 4 (Day 13): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 13): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 13): Re-read the code comments for clarity.
