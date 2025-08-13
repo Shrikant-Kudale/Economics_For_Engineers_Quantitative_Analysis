@@ -134,3 +134,5 @@ print(math.log(2) / math.log(1.08))   # exact doubling time at 8%
 > Revision note 7 (Day 13): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 13): Polished the key takeaways section.
+
+> Revision note 9 (Day 13): Reviewed the formulas and units for consistency.
