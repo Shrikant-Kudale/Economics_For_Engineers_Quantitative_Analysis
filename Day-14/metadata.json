@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-08-14",
+  "topic": "Cash Flow Diagrams & Equivalence Factors ($F/P, P/F, F/A, P/A, A/P, A/F$)",
+  "commit_messages": [
+    "Day 14: outline equivalence factors principles in README",
+    "Day 14: document key formulas for equivalence factors",
+    "Day 14: implement econ_model.py for equivalence factors",
+    "Day 14: add worked numerical example and interpretation",
+    "Day 14: add practice exercises and finalise metadata"
+  ]
+}
