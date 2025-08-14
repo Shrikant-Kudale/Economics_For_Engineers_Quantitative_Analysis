@@ -151,3 +151,5 @@ print(np.sum((1.10) ** -years))         # equals (P/A, 10%, 5)
 > Revision note 7 (Day 14): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 14): Polished the key takeaways section.
+
+> Revision note 9 (Day 14): Reviewed the formulas and units for consistency.
