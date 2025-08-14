@@ -127,3 +127,5 @@ print(np.sum((1.10) ** -years))         # equals (P/A, 10%, 5)
 > Revision note 1 (Day 14): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 14): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 14): Added a reminder to cross-check answers by hand calculation.
