@@ -147,3 +147,5 @@ print(np.sum((1.10) ** -years))         # equals (P/A, 10%, 5)
 > Revision note 5 (Day 14): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 14): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 14): Confirmed the exercises match the day's learning goals.
