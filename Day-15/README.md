@@ -132,3 +132,5 @@ print(np.sum(flows / 1.12 ** t))        # brute-force present worth
 > Revision note 5 (Day 15): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 15): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 15): Confirmed the exercises match the day's learning goals.
