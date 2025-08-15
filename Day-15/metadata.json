@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-08-15",
+  "topic": "Arithmetic & Geometric Gradient Cash Flow Series",
+  "commit_messages": [
+    "Day 15: outline gradient series principles in README",
+    "Day 15: document key formulas for gradient series",
+    "Day 15: implement econ_model.py for gradient series",
+    "Day 15: add worked numerical example and interpretation",
+    "Day 15: add practice exercises and finalise metadata"
+  ]
+}
