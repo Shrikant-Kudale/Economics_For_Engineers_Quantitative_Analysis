@@ -112,3 +112,5 @@ print(np.sum(flows / 1.12 ** t))        # brute-force present worth
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 15): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 15): Clarified the interpretation of the numerical results.
