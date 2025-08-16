@@ -124,3 +124,5 @@ print(np.sum(flows * discount))          # vectorised NPV
 > Revision note 3 (Day 16): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 16): Tidied wording in the worked example description.
+
+> Revision note 1 (Day 16): Reviewed the formulas and units for consistency.
