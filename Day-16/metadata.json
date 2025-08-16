@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-08-16",
+  "topic": "Net Present Value (NPV) & Future Worth Comparison of Engineering Alternatives",
+  "commit_messages": [
+    "Day 16: outline NPV and future worth principles in README",
+    "Day 16: document key formulas for NPV and future worth",
+    "Day 16: implement econ_model.py for NPV and future worth",
+    "Day 16: add worked numerical example and interpretation",
+    "Day 16: add practice exercises and finalise metadata"
+  ]
+}
