@@ -118,3 +118,5 @@ print(np.sum(flows * discount))          # vectorised NPV
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 16): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 16): Clarified the interpretation of the numerical results.
