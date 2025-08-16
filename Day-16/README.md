@@ -116,3 +116,5 @@ print(np.sum(flows * discount))          # vectorised NPV
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 16): Reviewed the formulas and units for consistency.
