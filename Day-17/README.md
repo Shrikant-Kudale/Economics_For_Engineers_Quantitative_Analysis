@@ -122,3 +122,5 @@ print(brentq(npv, 0.0, 1.0))      # IRR of a simple 3-year project
 > Revision note 4 (Day 17): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 17): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 17): Re-read the code comments for clarity.
