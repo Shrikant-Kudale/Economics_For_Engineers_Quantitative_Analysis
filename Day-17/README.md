@@ -104,3 +104,5 @@ print(brentq(npv, 0.0, 1.0))      # IRR of a simple 3-year project
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 17): Reviewed the formulas and units for consistency.
