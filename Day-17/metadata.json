@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-08-17",
+  "topic": "Internal Rate of Return (IRR) & Incremental IRR Analysis (`scipy.optimize.brentq`)",
+  "commit_messages": [
+    "Day 17: outline IRR and incremental IRR principles in README",
+    "Day 17: document key formulas for IRR and incremental IRR",
+    "Day 17: implement econ_model.py for IRR and incremental IRR",
+    "Day 17: add worked numerical example and interpretation",
+    "Day 17: add practice exercises and finalise metadata"
+  ]
+}
