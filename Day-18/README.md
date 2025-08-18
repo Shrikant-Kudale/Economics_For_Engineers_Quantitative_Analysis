@@ -116,3 +116,5 @@ print(np.cumsum(flows))        # cumulative cash flow shows the recovery year
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 18): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 18): Clarified the interpretation of the numerical results.
