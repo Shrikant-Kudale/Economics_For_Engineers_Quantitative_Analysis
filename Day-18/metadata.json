@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-08-18",
+  "topic": "Payback Period, Discounted Payback & Profitability Index (PI)",
+  "commit_messages": [
+    "Day 18: outline payback and profitability index principles in README",
+    "Day 18: document key formulas for payback and profitability index",
+    "Day 18: implement econ_model.py for payback and profitability index",
+    "Day 18: add worked numerical example and interpretation",
+    "Day 18: add practice exercises and finalise metadata"
+  ]
+}
