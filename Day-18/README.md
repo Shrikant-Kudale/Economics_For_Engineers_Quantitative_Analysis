@@ -130,3 +130,5 @@ print(np.cumsum(flows))        # cumulative cash flow shows the recovery year
 > Revision note 1 (Day 18): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 18): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 18): Added a reminder to cross-check answers by hand calculation.
