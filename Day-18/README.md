@@ -142,3 +142,5 @@ print(np.cumsum(flows))        # cumulative cash flow shows the recovery year
 > Revision note 7 (Day 18): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 18): Polished the key takeaways section.
+
+> Revision note 9 (Day 18): Reviewed the formulas and units for consistency.
