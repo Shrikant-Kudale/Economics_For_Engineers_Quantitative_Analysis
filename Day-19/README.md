@@ -129,3 +129,5 @@ print(statistics.mean(ratios), statistics.median(ratios))
 > Revision note 4 (Day 19): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 19): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 19): Re-read the code comments for clarity.
