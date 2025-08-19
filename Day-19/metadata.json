@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-08-19",
+  "topic": "Benefit-Cost Ratio (BCR) Analysis for Public Infrastructure Projects",
+  "commit_messages": [
+    "Day 19: outline benefit-cost ratio principles in README",
+    "Day 19: document key formulas for benefit-cost ratio",
+    "Day 19: implement econ_model.py for benefit-cost ratio",
+    "Day 19: add worked numerical example and interpretation",
+    "Day 19: add practice exercises and finalise metadata"
+  ]
+}
