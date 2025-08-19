@@ -131,3 +131,5 @@ print(statistics.mean(ratios), statistics.median(ratios))
 > Revision note 5 (Day 19): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 19): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 19): Confirmed the exercises match the day's learning goals.
