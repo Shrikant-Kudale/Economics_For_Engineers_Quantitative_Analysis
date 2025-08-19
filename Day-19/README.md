@@ -111,3 +111,5 @@ print(statistics.mean(ratios), statistics.median(ratios))
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 19): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 19): Clarified the interpretation of the numerical results.
