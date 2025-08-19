@@ -135,3 +135,5 @@ print(statistics.mean(ratios), statistics.median(ratios))
 > Revision note 7 (Day 19): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 19): Polished the key takeaways section.
+
+> Revision note 9 (Day 19): Reviewed the formulas and units for consistency.
