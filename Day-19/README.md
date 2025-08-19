@@ -121,3 +121,5 @@ print(statistics.mean(ratios), statistics.median(ratios))
 > Revision note 5 (Day 19): Noted an extension idea for further practice.
 
 > Revision note 1 (Day 19): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 19): Clarified the interpretation of the numerical results.
