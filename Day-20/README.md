@@ -134,3 +134,5 @@ print((cost - salvage) * (n - years + 1) / (n * (n + 1) / 2))    # SYD charges
 > Revision note 4 (Day 20): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 20): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 20): Re-read the code comments for clarity.
