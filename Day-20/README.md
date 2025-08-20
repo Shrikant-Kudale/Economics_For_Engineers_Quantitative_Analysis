@@ -126,3 +126,5 @@ print((cost - salvage) * (n - years + 1) / (n * (n + 1) / 2))    # SYD charges
 > Revision note 5 (Day 20): Noted an extension idea for further practice.
 
 > Revision note 1 (Day 20): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 20): Clarified the interpretation of the numerical results.
