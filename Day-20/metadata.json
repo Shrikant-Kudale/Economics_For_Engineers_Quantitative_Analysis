@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-08-20",
+  "topic": "Depreciation Accounting — Straight-Line, Declining Balance & Sum-of-Years-Digits",
+  "commit_messages": [
+    "Day 20: outline depreciation methods principles in README",
+    "Day 20: document key formulas for depreciation methods",
+    "Day 20: implement econ_model.py for depreciation methods",
+    "Day 20: add worked numerical example and interpretation",
+    "Day 20: add practice exercises and finalise metadata"
+  ]
+}
