@@ -124,3 +124,5 @@ print(int(np.argmin(euac)) + 1)       # economic service life in years
 > Revision note 1 (Day 21): Reviewed the formulas and units for consistency.
 
 > Revision note 2 (Day 21): Clarified the interpretation of the numerical results.
+
+> Revision note 3 (Day 21): Added a reminder to cross-check answers by hand calculation.
