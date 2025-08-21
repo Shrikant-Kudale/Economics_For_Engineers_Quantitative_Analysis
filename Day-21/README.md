@@ -110,3 +110,5 @@ print(int(np.argmin(euac)) + 1)       # economic service life in years
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 21): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 21): Clarified the interpretation of the numerical results.
