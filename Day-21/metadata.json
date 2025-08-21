@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-08-21",
+  "topic": "Equipment Replacement Analysis — Defender vs. Challenger Economic Service Life",
+  "commit_messages": [
+    "Day 21: outline replacement analysis principles in README",
+    "Day 21: document key formulas for replacement analysis",
+    "Day 21: implement econ_model.py for replacement analysis",
+    "Day 21: add worked numerical example and interpretation",
+    "Day 21: add practice exercises and finalise metadata"
+  ]
+}
