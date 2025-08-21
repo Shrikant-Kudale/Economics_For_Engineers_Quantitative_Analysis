@@ -108,3 +108,5 @@ print(int(np.argmin(euac)) + 1)       # economic service life in years
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 21): Reviewed the formulas and units for consistency.
