@@ -134,3 +134,5 @@ print(brentq(gap, 1, 1e6))          # make-vs-buy break-even volume
 > Revision note 7 (Day 22): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 22): Polished the key takeaways section.
+
+> Revision note 9 (Day 22): Reviewed the formulas and units for consistency.
