@@ -130,3 +130,5 @@ print(brentq(gap, 1, 1e6))          # make-vs-buy break-even volume
 > Revision note 5 (Day 22): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 22): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 22): Confirmed the exercises match the day's learning goals.
