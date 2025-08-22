@@ -120,3 +120,5 @@ print(brentq(gap, 1, 1e6))          # make-vs-buy break-even volume
 > Revision note 4 (Day 22): Tidied wording in the worked example description.
 
 > Revision note 1 (Day 22): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 22): Clarified the interpretation of the numerical results.
