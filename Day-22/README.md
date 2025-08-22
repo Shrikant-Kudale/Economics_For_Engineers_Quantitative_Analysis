@@ -112,3 +112,5 @@ print(brentq(gap, 1, 1e6))          # make-vs-buy break-even volume
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 22): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 22): Clarified the interpretation of the numerical results.
