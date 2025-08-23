@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-08-23",
+  "topic": "Inflation-Adjusted Cash Flows — Real vs. Nominal Interest Rates (Fisher Equation)",
+  "commit_messages": [
+    "Day 23: outline real vs nominal rates principles in README",
+    "Day 23: document key formulas for real vs nominal rates",
+    "Day 23: implement econ_model.py for real vs nominal rates",
+    "Day 23: add worked numerical example and interpretation",
+    "Day 23: add practice exercises and finalise metadata"
+  ]
+}
