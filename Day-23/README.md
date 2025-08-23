@@ -113,3 +113,5 @@ print(r, (1 + r) * (1 + f) - 1)       # second value recovers 0.14
 > Revision note 3 (Day 23): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 23): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 23): Noted an extension idea for further practice.
