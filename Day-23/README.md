@@ -133,3 +133,5 @@ print(r, (1 + r) * (1 + f) - 1)       # second value recovers 0.14
 > Revision note 7 (Day 23): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 23): Polished the key takeaways section.
+
+> Revision note 9 (Day 23): Reviewed the formulas and units for consistency.
