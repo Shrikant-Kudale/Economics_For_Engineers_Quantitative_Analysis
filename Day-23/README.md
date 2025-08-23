@@ -107,3 +107,5 @@ print(r, (1 + r) * (1 + f) - 1)       # second value recovers 0.14
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 23): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 23): Clarified the interpretation of the numerical results.
