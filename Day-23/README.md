@@ -105,3 +105,5 @@ print(r, (1 + r) * (1 + f) - 1)       # second value recovers 0.14
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 23): Reviewed the formulas and units for consistency.
