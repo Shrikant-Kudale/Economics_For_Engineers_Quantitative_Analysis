@@ -129,3 +129,5 @@ print(r, (1 + r) * (1 + f) - 1)       # second value recovers 0.14
 > Revision note 5 (Day 23): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 23): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 23): Confirmed the exercises match the day's learning goals.
