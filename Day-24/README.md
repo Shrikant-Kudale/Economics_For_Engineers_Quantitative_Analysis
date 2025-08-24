@@ -140,3 +140,5 @@ print(statistics.mean(draws), statistics.stdev(draws))
 > Revision note 5 (Day 24): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 24): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 24): Confirmed the exercises match the day's learning goals.
