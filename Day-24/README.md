@@ -144,3 +144,5 @@ print(statistics.mean(draws), statistics.stdev(draws))
 > Revision note 7 (Day 24): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 24): Polished the key takeaways section.
+
+> Revision note 9 (Day 24): Reviewed the formulas and units for consistency.
