@@ -130,3 +130,5 @@ print(statistics.mean(draws), statistics.stdev(draws))
 > Revision note 6 (Day 24): Re-read the code comments for clarity.
 
 > Revision note 1 (Day 24): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 24): Clarified the interpretation of the numerical results.
