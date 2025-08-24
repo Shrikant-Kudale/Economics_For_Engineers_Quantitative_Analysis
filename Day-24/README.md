@@ -134,3 +134,5 @@ print(statistics.mean(draws), statistics.stdev(draws))
 > Revision note 2 (Day 24): Clarified the interpretation of the numerical results.
 
 > Revision note 3 (Day 24): Added a reminder to cross-check answers by hand calculation.
+
+> Revision note 4 (Day 24): Tidied wording in the worked example description.
