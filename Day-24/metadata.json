@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-08-24",
+  "topic": "Sensitivity Analysis, Scenario Modeling & Decision Trees Under Risk",
+  "commit_messages": [
+    "Day 24: outline sensitivity, scenarios and decision trees principles in README",
+    "Day 24: document key formulas for sensitivity, scenarios and decision trees",
+    "Day 24: implement econ_model.py for sensitivity, scenarios and decision trees",
+    "Day 24: add worked numerical example and interpretation",
+    "Day 24: add practice exercises and finalise metadata"
+  ]
+}
