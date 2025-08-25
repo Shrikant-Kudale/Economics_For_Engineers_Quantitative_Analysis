@@ -134,3 +134,5 @@ print((output - inputs).sum())          # value added = 238
 > Revision note 3 (Day 25): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 25): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 25): Noted an extension idea for further practice.
