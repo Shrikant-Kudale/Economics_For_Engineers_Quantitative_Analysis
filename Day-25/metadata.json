@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-08-25",
+  "topic": "Macroeconomics — GDP Measurement (Expenditure, Income & Value-Added Approaches)",
+  "commit_messages": [
+    "Day 25: outline GDP measurement principles in README",
+    "Day 25: document key formulas for GDP measurement",
+    "Day 25: implement econ_model.py for GDP measurement",
+    "Day 25: add worked numerical example and interpretation",
+    "Day 25: add practice exercises and finalise metadata"
+  ]
+}
