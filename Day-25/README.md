@@ -116,3 +116,5 @@ print((output - inputs).sum())          # value added = 238
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 25): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 25): Clarified the interpretation of the numerical results.
