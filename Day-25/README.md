@@ -126,3 +126,5 @@ print((output - inputs).sum())          # value added = 238
 > Revision note 5 (Day 25): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 25): Re-read the code comments for clarity.
+
+> Revision note 1 (Day 25): Reviewed the formulas and units for consistency.
