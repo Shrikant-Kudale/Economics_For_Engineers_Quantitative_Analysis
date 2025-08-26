@@ -137,3 +137,5 @@ print(np.dot(weights, relatives))        # weighted WPI
 > Revision note 4 (Day 26): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 26): Noted an extension idea for further practice.
+
+> Revision note 1 (Day 26): Reviewed the formulas and units for consistency.
