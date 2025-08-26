@@ -129,3 +129,5 @@ print(np.dot(weights, relatives))        # weighted WPI
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 26): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 26): Clarified the interpretation of the numerical results.
