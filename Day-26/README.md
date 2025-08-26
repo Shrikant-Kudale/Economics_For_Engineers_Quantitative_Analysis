@@ -133,3 +133,5 @@ print(np.dot(weights, relatives))        # weighted WPI
 > Revision note 2 (Day 26): Clarified the interpretation of the numerical results.
 
 > Revision note 3 (Day 26): Added a reminder to cross-check answers by hand calculation.
+
+> Revision note 4 (Day 26): Tidied wording in the worked example description.
