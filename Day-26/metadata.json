@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-08-26",
+  "topic": "Inflation Indices (CPI, WPI, GDP Deflator) & Unemployment Types",
+  "commit_messages": [
+    "Day 26: outline inflation indices and unemployment principles in README",
+    "Day 26: document key formulas for inflation indices and unemployment",
+    "Day 26: implement econ_model.py for inflation indices and unemployment",
+    "Day 26: add worked numerical example and interpretation",
+    "Day 26: add practice exercises and finalise metadata"
+  ]
+}
