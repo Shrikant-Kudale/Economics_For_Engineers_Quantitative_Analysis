@@ -126,3 +126,5 @@ print(emi(5_000_000, 9.25, 120))
 > Revision note 6 (Day 27): Re-read the code comments for clarity.
 
 > Revision note 1 (Day 27): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 27): Clarified the interpretation of the numerical results.
