@@ -122,3 +122,5 @@ print(emi(5_000_000, 9.25, 120))
 > Revision note 4 (Day 27): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 27): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 27): Re-read the code comments for clarity.
