@@ -138,3 +138,5 @@ print(emi(5_000_000, 9.25, 120))
 > Revision note 6 (Day 27): Re-read the code comments for clarity.
 
 > Revision note 7 (Day 27): Confirmed the exercises match the day's learning goals.
+
+> Revision note 8 (Day 27): Polished the key takeaways section.
