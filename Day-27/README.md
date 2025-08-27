@@ -130,3 +130,5 @@ print(emi(5_000_000, 9.25, 120))
 > Revision note 2 (Day 27): Clarified the interpretation of the numerical results.
 
 > Revision note 3 (Day 27): Added a reminder to cross-check answers by hand calculation.
+
+> Revision note 4 (Day 27): Tidied wording in the worked example description.
