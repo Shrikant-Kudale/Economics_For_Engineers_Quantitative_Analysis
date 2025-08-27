@@ -114,3 +114,5 @@ print(emi(5_000_000, 9.25, 120))
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 27): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 27): Clarified the interpretation of the numerical results.
