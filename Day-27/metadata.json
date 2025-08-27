@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-08-27",
+  "topic": "Monetary Policy — Central Bank Repo Rates, Money Multiplier & Open Market Ops",
+  "commit_messages": [
+    "Day 27: outline monetary policy principles in README",
+    "Day 27: document key formulas for monetary policy",
+    "Day 27: implement econ_model.py for monetary policy",
+    "Day 27: add worked numerical example and interpretation",
+    "Day 27: add practice exercises and finalise metadata"
+  ]
+}
