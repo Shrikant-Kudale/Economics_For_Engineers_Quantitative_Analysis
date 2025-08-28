@@ -136,3 +136,5 @@ print(rounds.sum(), 1 / (1 - mpc))      # geometric series converges to k
 > Revision note 5 (Day 28): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 28): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 28): Confirmed the exercises match the day's learning goals.
