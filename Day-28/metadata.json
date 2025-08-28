@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-08-28",
+  "topic": "Fiscal Policy — Government Budgeting, Multiplier Effect & Crowding Out",
+  "commit_messages": [
+    "Day 28: outline fiscal policy principles in README",
+    "Day 28: document key formulas for fiscal policy",
+    "Day 28: implement econ_model.py for fiscal policy",
+    "Day 28: add worked numerical example and interpretation",
+    "Day 28: add practice exercises and finalise metadata"
+  ]
+}
