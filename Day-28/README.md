@@ -124,3 +124,5 @@ print(rounds.sum(), 1 / (1 - mpc))      # geometric series converges to k
 > Revision note 3 (Day 28): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 28): Tidied wording in the worked example description.
+
+> Revision note 1 (Day 28): Reviewed the formulas and units for consistency.
