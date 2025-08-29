@@ -122,3 +122,5 @@ print(math.isclose(90000 / 1100, 81.82, rel_tol=1e-3))   # PPP rate check
 > Revision note 2 (Day 29): Clarified the interpretation of the numerical results.
 
 > Revision note 3 (Day 29): Added a reminder to cross-check answers by hand calculation.
+
+> Revision note 4 (Day 29): Tidied wording in the worked example description.
