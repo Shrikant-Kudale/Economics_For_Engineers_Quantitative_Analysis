@@ -118,3 +118,5 @@ print(math.isclose(90000 / 1100, 81.82, rel_tol=1e-3))   # PPP rate check
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 29): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 29): Clarified the interpretation of the numerical results.
