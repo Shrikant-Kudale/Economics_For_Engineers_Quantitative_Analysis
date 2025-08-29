@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-08-29",
+  "topic": "International Trade — Comparative Advantage, Exchange Rates & Balance of Payments",
+  "commit_messages": [
+    "Day 29: outline international trade principles in README",
+    "Day 29: document key formulas for international trade",
+    "Day 29: implement econ_model.py for international trade",
+    "Day 29: add worked numerical example and interpretation",
+    "Day 29: add practice exercises and finalise metadata"
+  ]
+}
