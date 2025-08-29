@@ -138,3 +138,5 @@ print(math.isclose(90000 / 1100, 81.82, rel_tol=1e-3))   # PPP rate check
 > Revision note 4 (Day 29): Tidied wording in the worked example description.
 
 > Revision note 5 (Day 29): Noted an extension idea for further practice.
+
+> Revision note 6 (Day 29): Re-read the code comments for clarity.
