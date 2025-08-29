@@ -140,3 +140,5 @@ print(math.isclose(90000 / 1100, 81.82, rel_tol=1e-3))   # PPP rate check
 > Revision note 5 (Day 29): Noted an extension idea for further practice.
 
 > Revision note 6 (Day 29): Re-read the code comments for clarity.
+
+> Revision note 7 (Day 29): Confirmed the exercises match the day's learning goals.
