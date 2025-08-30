@@ -127,3 +127,5 @@ print(statistics.mean(high_anchor) - statistics.mean(low_anchor))
 > Revision note 5 (Day 30): Noted an extension idea for further practice.
 
 > Revision note 1 (Day 30): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 30): Clarified the interpretation of the numerical results.
