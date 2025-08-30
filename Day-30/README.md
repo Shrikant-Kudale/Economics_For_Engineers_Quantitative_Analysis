@@ -141,3 +141,5 @@ print(statistics.mean(high_anchor) - statistics.mean(low_anchor))
 > Revision note 7 (Day 30): Confirmed the exercises match the day's learning goals.
 
 > Revision note 8 (Day 30): Polished the key takeaways section.
+
+> Revision note 9 (Day 30): Reviewed the formulas and units for consistency.
