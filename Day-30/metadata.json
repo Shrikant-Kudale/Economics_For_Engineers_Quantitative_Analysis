@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-08-30",
+  "topic": "Behavioral Economics — Loss Aversion, Sunk Cost Fallacy & Anchoring",
+  "commit_messages": [
+    "Day 30: outline behavioural economics principles in README",
+    "Day 30: document key formulas for behavioural economics",
+    "Day 30: implement econ_model.py for behavioural economics",
+    "Day 30: add worked numerical example and interpretation",
+    "Day 30: add practice exercises and finalise metadata"
+  ]
+}
