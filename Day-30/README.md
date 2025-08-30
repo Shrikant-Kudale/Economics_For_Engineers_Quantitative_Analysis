@@ -133,3 +133,5 @@ print(statistics.mean(high_anchor) - statistics.mean(low_anchor))
 > Revision note 3 (Day 30): Added a reminder to cross-check answers by hand calculation.
 
 > Revision note 4 (Day 30): Tidied wording in the worked example description.
+
+> Revision note 5 (Day 30): Noted an extension idea for further practice.
