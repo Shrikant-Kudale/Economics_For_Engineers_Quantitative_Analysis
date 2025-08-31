@@ -143,3 +143,5 @@ print(brentq(lambda r: sum(cf / (1 + r) ** t for t, cf in enumerate(flows)), 0, 
 > Revision note 5 (Day 31): Noted an extension idea for further practice.
 
 > Revision note 1 (Day 31): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 31): Clarified the interpretation of the numerical results.
