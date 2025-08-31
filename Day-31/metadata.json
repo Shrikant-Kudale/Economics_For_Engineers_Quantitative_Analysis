@@ -1,0 +1,12 @@
+{
+  "day": 31,
+  "date": "2025-08-31",
+  "topic": "Capstone — Automated Engineering Project Appraisal & NPV/IRR/BCR Toolkit",
+  "commit_messages": [
+    "Day 31: outline project appraisal toolkit principles in README",
+    "Day 31: document key formulas for project appraisal toolkit",
+    "Day 31: implement econ_model.py for project appraisal toolkit",
+    "Day 31: add worked numerical example and interpretation",
+    "Day 31: add practice exercises and finalise metadata"
+  ]
+}
