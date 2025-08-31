@@ -133,3 +133,5 @@ print(brentq(lambda r: sum(cf / (1 + r) ** t for t, cf in enumerate(flows)), 0, 
 | `metadata.json` | Day number, date, topic and commit messages |
 
 > Revision note 1 (Day 31): Reviewed the formulas and units for consistency.
+
+> Revision note 2 (Day 31): Clarified the interpretation of the numerical results.
