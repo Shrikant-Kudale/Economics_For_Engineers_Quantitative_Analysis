@@ -131,3 +131,5 @@ print(brentq(lambda r: sum(cf / (1 + r) ** t for t, cf in enumerate(flows)), 0, 
 | `README.md` | This guide: principles, formulas, code and exercises |
 | `econ_model.py` | Worked numerical solution in Python |
 | `metadata.json` | Day number, date, topic and commit messages |
+
+> Revision note 1 (Day 31): Reviewed the formulas and units for consistency.
