@@ -16,13 +16,10 @@ A 31-day, undergraduate-level course in **Engineering Economics and Managerial E
 ```
 Economics-for-Engineers-Quantitative-Analysis/
 ├── README.md
-├── repo_metadata.json
 ├── requirements.txt
-├── backdate_commit_pipeline.py
 ├── Day-01/ ... Day-31/
 │   ├── README.md        (principles, formulas, code, exercises)
 │   ├── econ_model.py    (worked numerical solution)
-│   └── metadata.json    (day, date, topic, commit messages)
 ```
 
 ## 31-Day Curriculum
