@@ -68,19 +68,3 @@ Economics-for-Engineers-Quantitative-Analysis/
 3. Open a day's `README.md`, read the theory and formulas, then run `python econ_model.py` inside that folder.
 4. Attempt the practice exercises by modifying the inputs in the script.
 
-## Backdated Commit Pipeline
-
-`backdate_commit_pipeline.py` builds a Git history that follows the August 2025 schedule.
-
-1. Create an **empty** repository on GitHub and copy its URL.
-2. From this folder run `python backdate_commit_pipeline.py`.
-3. Enter the repository URL, the minimum commits per day (default 2) and the maximum (default 5).
-4. The script commits Day-01 to Day-31 with daytime timestamps in the +05:30 timezone, prints a summary table and asks `Push all commits to origin main now? [y/N]`.
-
-Use it only for your own repository and be transparent that the commit dates reflect a planned schedule.
-
-## Conventions
-
-- Currency amounts are in Indian rupees (Rs); 1 lakh = 100,000 and 1 crore = 10,000,000.
-- Cash flows occur at the end of each period unless stated otherwise.
-- MARR means the minimum attractive rate of return.
